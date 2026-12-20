@@ -37,7 +37,7 @@ const stripes = (white) =>
     .map((c, i) => `<rect x="${200 + i * 6}" y="${i * 22}" width="600" height="22" fill="${c}"/>`)
     .join('')
 // The stripes stop a little short of the cube instead of running under it.
-const art = ({ card, white = card, size = 512, height = size }) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 ${(512 - height) / 2} 512 ${height}" width="${size}" height="${(size * height) / 512}">
+const art = ({ card, white = card, size = 512, height = 512 }) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 ${(512 - height) / 2} 512 ${height}" width="${size}" height="${(size * height) / 512}">
   <defs><mask id="clear" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
     <rect width="512" height="512" fill="white"/>
     <g transform="${place} rotate(-8,26,27)"><path d="${outline}" fill="black" stroke="black" stroke-width="1" stroke-linejoin="round"/></g>
